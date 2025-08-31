@@ -1,0 +1,8 @@
+.env
+env
+venv
+.idea
+
+# python
+.venv
+__pycache__
